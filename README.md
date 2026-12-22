@@ -83,10 +83,6 @@ Research focused on **generative molecular optimization**, exploring how deep le
 
 ## Public Projects
 
-### [Image Inpainting](https://github.com/ragibglv/Image-Inpainting-YZV-302E)
-
-Deep learning approaches to image reconstruction, exploring encoder-decoder and Transformer-based architectures with experimental model comparisons.
-
 ### [Spam Detection AI](https://github.com/ragibglv/YZV311E_Data_Mining_Project)
 
 Collaborative NLP project exploring traditional machine learning, ensemble classifiers, and BERT-based spam classification across text datasets.
